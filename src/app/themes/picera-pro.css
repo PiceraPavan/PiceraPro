@@ -1,0 +1,56 @@
+/* ============================================================
+   THEME: PicEra Pro  (DEFAULT BRAND)
+   Brand: Violet #7C3AED → Purple #A855F7 → Pink #EC4899
+   Mode:  Light
+   ============================================================ */
+:root,
+[data-theme="picera-pro"] {
+  --background:          oklch(0.99 0.004 293);
+  --foreground:          oklch(0.12 0.02 293);
+  --card:                oklch(1 0 0);
+  --card-foreground:     oklch(0.12 0.02 293);
+  --popover:             oklch(1 0 0);
+  --popover-foreground:  oklch(0.12 0.02 293);
+
+  /* Primary — Violet #7C3AED */
+  --primary:             oklch(0.54 0.29 293);
+  --primary-foreground:  oklch(1 0 0);
+
+  --secondary:           oklch(0.95 0.01 293);
+  --secondary-foreground: oklch(0.12 0.02 293);
+
+  --muted:               oklch(0.96 0.008 293);
+  --muted-foreground:    oklch(0.52 0.02 293);
+
+  /* Accent — Hot Pink #EC4899 */
+  --accent:              oklch(0.65 0.23 340);
+  --accent-foreground:   oklch(1 0 0);
+
+  --destructive:         oklch(0.577 0.245 27.325);
+
+  --border:              oklch(0.91 0.012 293);
+  --input:               oklch(0.91 0.012 293);
+  --ring:                oklch(0.54 0.29 293);
+
+  --radius: 0.5rem;
+
+  --chart-1:             oklch(0.54 0.29 293);
+  --chart-2:             oklch(0.63 0.27 293);
+  --chart-3:             oklch(0.65 0.23 340);
+  --chart-4:             oklch(0.72 0.18 293);
+  --chart-5:             oklch(0.45 0.25 293);
+
+  --sidebar:             oklch(0.97 0.008 293);
+  --sidebar-foreground:  oklch(0.12 0.02 293);
+  --sidebar-primary:     oklch(0.54 0.29 293);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent:      oklch(0.95 0.01 293);
+  --sidebar-accent-foreground: oklch(0.12 0.02 293);
+  --sidebar-border:      oklch(0.91 0.012 293);
+  --sidebar-ring:        oklch(0.54 0.29 293);
+
+  /* ── Brand gradient tokens (use in custom components) ── */
+  --brand-from:          oklch(0.54 0.29 293);   /* #7C3AED */
+  --brand-mid:           oklch(0.63 0.27 293);   /* #A855F7 */
+  --brand-to:            oklch(0.65 0.23 340);   /* #EC4899 */
+}

@@ -1,0 +1,12 @@
+# Disable MultiViews so Apache doesn't guess file extensions
+Options -MultiViews -Indexes
+
+# Turn on the rewrite engine
+RewriteEngine On
+
+# If the requested file or directory doesn't exist physically...
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# ...Redirect or rewrite the URL to serve Next.js's export 404 page
+RewriteRule ^(.*)$ /404.html [L]

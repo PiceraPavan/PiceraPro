@@ -1,0 +1,55 @@
+/* ============================================================
+   THEME: Studio Dark  (OWNER'S THEME — Theme A)
+   Brand: Electric Violet + Rose Gold on deep studio black
+   Mode:  Dark
+   ============================================================ */
+[data-theme="studio-dark"] {
+  --background:          oklch(0.115 0.01 270);
+  --foreground:          oklch(0.965 0.005 270);
+  --card:                oklch(0.135 0.012 270);
+  --card-foreground:     oklch(0.965 0.005 270);
+  --popover:             oklch(0.155 0.015 270);
+  --popover-foreground:  oklch(0.965 0.005 270);
+
+  /* Primary — Electric Violet #8B5CF6 */
+  --primary:             oklch(0.627 0.265 293);
+  --primary-foreground:  oklch(1 0 0);
+
+  --secondary:           oklch(0.175 0.012 270);
+  --secondary-foreground: oklch(0.965 0.005 270);
+
+  --muted:               oklch(0.175 0.012 270);
+  --muted-foreground:    oklch(0.575 0.015 270);
+
+  /* Accent — Rose Gold / Magenta */
+  --accent:              oklch(0.68 0.22 340);
+  --accent-foreground:   oklch(1 0 0);
+
+  --destructive:         oklch(0.704 0.191 22.216);
+
+  --border:              oklch(0.22 0.015 270 / 80%);
+  --input:               oklch(0.22 0.015 270 / 60%);
+  --ring:                oklch(0.627 0.265 293);
+
+  --radius: 0.5rem;
+
+  --chart-1:             oklch(0.627 0.265 293);
+  --chart-2:             oklch(0.68 0.22 340);
+  --chart-3:             oklch(0.75 0.18 45);
+  --chart-4:             oklch(0.72 0.19 200);
+  --chart-5:             oklch(0.55 0.25 293);
+
+  --sidebar:             oklch(0.135 0.012 270);
+  --sidebar-foreground:  oklch(0.965 0.005 270);
+  --sidebar-primary:     oklch(0.627 0.265 293);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent:      oklch(0.175 0.012 270);
+  --sidebar-accent-foreground: oklch(0.965 0.005 270);
+  --sidebar-border:      oklch(0.22 0.015 270 / 80%);
+  --sidebar-ring:        oklch(0.627 0.265 293);
+
+  /* ── Brand gradient tokens ── */
+  --brand-from:          oklch(0.627 0.265 293);
+  --brand-mid:           oklch(0.70 0.25 293);
+  --brand-to:            oklch(0.68 0.22 340);
+}
